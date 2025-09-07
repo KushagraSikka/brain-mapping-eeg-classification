@@ -4,13 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brain Mapping EEG Classification System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>🧠 Brain Mapping EEG Classification System</h1>
+            <h1>Brain Mapping EEG Classification System</h1>
             <p class="subtitle">2013 MATLAB Technology Project - Python Implementation</p>
             <p class="description">
                 This system analyzes EEG (electroencephalograph) signals using 2D Discrete Wavelet Transform 
@@ -21,7 +24,7 @@
         <div class="main-content">
             <!-- System Status -->
             <div class="status-panel">
-                <h3>📊 System Status</h3>
+                <h3>System Status</h3>
                 <div id="system-status">
                     <p>Loading system information...</p>
                 </div>
@@ -29,10 +32,10 @@
 
             <!-- Upload Section -->
             <div class="upload-section">
-                <h3>📁 Upload EEG Spectrogram</h3>
+                <h3>Upload EEG Spectrogram</h3>
                 <div class="upload-area" id="upload-area">
                     <div class="upload-content">
-                        <p>📤 Drag and drop an EEG spectrogram image here</p>
+                        <p>Drag and drop an EEG spectrogram image here</p>
                         <p>or</p>
                         <input type="file" id="file-input" accept=".png,.jpg,.jpeg,.bmp" style="display: none;">
                         <button id="browse-btn" class="btn btn-primary">Browse Files</button>
@@ -43,7 +46,7 @@
 
             <!-- Test Samples Section -->
             <div class="demo-section">
-                <h3>🧪 Try Demo Samples</h3>
+                <h3>Try Demo Samples</h3>
                 <p>Test the system with pre-generated synthetic EEG patterns:</p>
                 <div class="test-samples" id="test-samples">
                     {% if test_samples %}
@@ -60,7 +63,7 @@
 
             <!-- Results Section -->
             <div class="results-section" id="results-section" style="display: none;">
-                <h3>📋 Classification Results</h3>
+                <h3>Classification Results</h3>
                 <div class="results-grid">
                     <div class="result-card">
                         <h4>Classification</h4>
@@ -82,7 +85,7 @@
 
                 <!-- Detailed Results -->
                 <div class="detailed-results">
-                    <h4>📈 MSE Comparison with Reference Patterns</h4>
+                    <h4>MSE Comparison with Reference Patterns</h4>
                     <div id="mse-chart">
                         <canvas id="mse-canvas" width="600" height="200"></canvas>
                     </div>
@@ -90,7 +93,7 @@
 
                 <!-- Image Display -->
                 <div class="image-display">
-                    <h4>🖼️ Processed Image</h4>
+                    <h4>Processed Image</h4>
                     <div id="processed-image">
                         <img id="result-image" src="" alt="Processed EEG Image" style="display: none;">
                     </div>
@@ -99,7 +102,7 @@
 
             <!-- Algorithm Explanation -->
             <div class="algorithm-section">
-                <h3>🔬 Algorithm Overview</h3>
+                <h3>Algorithm Overview</h3>
                 <div class="algorithm-steps">
                     <div class="step">
                         <div class="step-number">1</div>
