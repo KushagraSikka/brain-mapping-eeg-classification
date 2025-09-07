@@ -8,11 +8,12 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
     min-height: 100vh;
-    color: #333;
-    line-height: 1.6;
+    color: #1a202c;
+    line-height: 1.7;
+    letter-spacing: -0.025em;
 }
 
 .container {
@@ -23,31 +24,35 @@ body {
 
 header {
     text-align: center;
-    background: rgba(255, 255, 255, 0.95);
-    padding: 30px;
-    border-radius: 15px;
-    margin-bottom: 30px;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-    backdrop-filter: blur(10px);
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 32px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
 }
 
 header h1 {
-    font-size: 2.5em;
-    color: #2c3e50;
-    margin-bottom: 10px;
+    font-size: 2.75rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 16px;
+    letter-spacing: -0.05em;
 }
 
 .subtitle {
-    font-size: 1.2em;
-    color: #7f8c8d;
-    margin-bottom: 15px;
+    font-size: 1.125rem;
+    color: #4a5568;
+    margin-bottom: 20px;
+    font-weight: 500;
 }
 
 .description {
-    font-size: 1em;
-    color: #555;
-    max-width: 800px;
+    font-size: 1rem;
+    color: #2d3748;
+    max-width: 700px;
     margin: 0 auto;
+    line-height: 1.75;
 }
 
 .main-content {
@@ -57,19 +62,26 @@ header h1 {
 
 /* Panel Styles */
 .status-panel, .upload-section, .demo-section, .results-section, .algorithm-section {
-    background: rgba(255, 255, 255, 0.95);
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
-    backdrop-filter: blur(5px);
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+    transition: box-shadow 0.3s ease;
+}
+
+.status-panel:hover, .upload-section:hover, .demo-section:hover, .results-section:hover, .algorithm-section:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 }
 
 .status-panel h3, .upload-section h3, .demo-section h3, .results-section h3, .algorithm-section h3 {
-    color: #2c3e50;
-    margin-bottom: 20px;
-    font-size: 1.5em;
-    border-bottom: 2px solid #3498db;
-    padding-bottom: 10px;
+    color: #1a202c;
+    margin-bottom: 24px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    border-bottom: 2px solid #3182ce;
+    padding-bottom: 12px;
+    letter-spacing: -0.025em;
 }
 
 /* Status Panel */
@@ -80,95 +92,113 @@ header h1 {
 }
 
 .status-item {
-    padding: 15px;
-    background: #f8f9fa;
-    border-radius: 8px;
-    border-left: 4px solid #3498db;
+    padding: 20px;
+    background: #f7fafc;
+    border-radius: 12px;
+    border-left: 4px solid #3182ce;
+    transition: transform 0.2s ease;
+}
+
+.status-item:hover {
+    transform: translateY(-2px);
 }
 
 .status-label {
-    font-weight: bold;
-    color: #2c3e50;
-    font-size: 0.9em;
+    font-weight: 600;
+    color: #2d3748;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
 }
 
 .status-value {
-    font-size: 1.1em;
-    color: #27ae60;
-    margin-top: 5px;
+    font-size: 1.25rem;
+    color: #38a169;
+    margin-top: 8px;
+    font-weight: 500;
 }
 
 /* Upload Section */
 .upload-area {
-    border: 3px dashed #bdc3c7;
-    border-radius: 10px;
-    padding: 40px 20px;
+    border: 2px dashed #cbd5e0;
+    border-radius: 12px;
+    padding: 48px 24px;
     text-align: center;
     transition: all 0.3s ease;
     cursor: pointer;
-    background: #fafafa;
+    background: #f7fafc;
 }
 
 .upload-area:hover, .upload-area.dragover {
-    border-color: #3498db;
-    background: #f0f8ff;
+    border-color: #3182ce;
+    background: #ebf8ff;
     transform: translateY(-2px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
 }
 
 .upload-content p {
-    margin: 10px 0;
-    color: #7f8c8d;
+    margin: 12px 0;
+    color: #4a5568;
+    font-size: 1rem;
 }
 
 .file-info {
-    font-size: 0.9em;
-    color: #95a5a6;
+    font-size: 0.875rem;
+    color: #718096;
+    margin-top: 16px;
 }
 
 /* Buttons */
 .btn {
     padding: 12px 24px;
     border: none;
-    border-radius: 6px;
+    border-radius: 8px;
     cursor: pointer;
-    font-size: 1em;
-    transition: all 0.3s ease;
-    margin: 5px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    margin: 6px;
     text-decoration: none;
     display: inline-block;
+    letter-spacing: 0.025em;
 }
 
 .btn-primary {
-    background: linear-gradient(45deg, #3498db, #2980b9);
+    background: #3182ce;
     color: white;
+    box-shadow: 0 2px 4px rgba(49, 130, 206, 0.2);
 }
 
 .btn-primary:hover {
-    background: linear-gradient(45deg, #2980b9, #1abc9c);
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+    background: #2c5aa0;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(49, 130, 206, 0.3);
 }
 
 .btn-secondary {
-    background: linear-gradient(45deg, #95a5a6, #7f8c8d);
+    background: #718096;
     color: white;
+    box-shadow: 0 2px 4px rgba(113, 128, 150, 0.2);
 }
 
 .btn-secondary:hover {
-    background: linear-gradient(45deg, #7f8c8d, #95a5a6);
-    transform: translateY(-2px);
+    background: #4a5568;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(113, 128, 150, 0.3);
 }
 
 .btn-sample {
-    background: linear-gradient(45deg, #e74c3c, #c0392b);
+    background: #e53e3e;
     color: white;
-    margin: 5px;
-    font-size: 0.9em;
+    margin: 6px;
+    font-size: 0.875rem;
+    box-shadow: 0 2px 4px rgba(229, 62, 62, 0.2);
 }
 
 .btn-sample:hover {
-    background: linear-gradient(45deg, #c0392b, #e74c3c);
-    transform: translateY(-2px);
+    background: #c53030;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(229, 62, 62, 0.3);
 }
 
 /* Test Samples */
@@ -332,11 +362,15 @@ header h1 {
 /* Footer */
 footer {
     text-align: center;
-    margin-top: 50px;
-    padding: 20px;
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 0.9em;
-    line-height: 1.8;
+    margin-top: 64px;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    color: #4a5568;
+    font-size: 0.875rem;
+    line-height: 1.75;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
 
 /* Responsive Design */
