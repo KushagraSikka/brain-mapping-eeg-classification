@@ -224,8 +224,8 @@ if __name__ == '__main__':
         print(f"Error loading reference database: {e}")
     
     print("\nStarting web server...")
-    print("Access the application at: http://localhost:9999")
+    print("Access the application at: http://localhost:3000")
     print("Press Ctrl+C to stop the server")
     
     # Run the Flask app
-    app.run(debug=True, host='0.0.0.0', port=9999)
+    app.run(debug=True, host='0.0.0.0', port=3000)
